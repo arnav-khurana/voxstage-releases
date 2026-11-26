@@ -1,0 +1,40 @@
+VoxStage — Legal, Trademark & Third-Party Attribution Notice
+==============================================================
+
+Copyright (c) 2026 Arnav Khurana (VoxStage). All Rights Reserved.
+Official Releases:   https://github.com/arnav-khurana/voxstage-releases
+Official Website:    https://voxstage.vercel.app
+Contact / Legal:     khuranaarnav20@gmail.com
+
+1. PROPRIETARY SOFTWARE & TRADEMARK NOTICE
+------------------------------------------
+VoxStage, its source code, compiled Windows binaries, UI design, and audio
+mixing pipelines are proprietary software owned by Arnav Khurana (see LICENSE).
+"VoxStage", the VoxStage logo, application icon, and "VoxStage Desktop Studio"
+branding are exclusive trademarks of Arnav Khurana and may not be used,
+imitated, or redistributed without prior written consent.
+
+2. AUDIO CONTENT & COPYRIGHT COMPLIANCE (DMCA)
+----------------------------------------------
+VoxStage is a local audio recording, calibration, and vocal mixing tool.
+VoxStage does not host, redistribute, or curate copyrighted music catalogs.
+Users are solely responsible for complying with applicable copyright laws,
+YouTube Terms of Service, and licensing requirements when importing backing
+tracks, recording covers, or publishing exported WAV audio files.
+
+For copyright inquiries or DMCA takedown requests, contact:
+khuranaarnav20@gmail.com
+
+3. THIRD-PARTY OPEN-SOURCE COMPONENTS
+-------------------------------------
+VoxStage incorporates or interacts with the following third-party open-source
+projects, each governed by its own respective license (not replaced by the
+VoxStage proprietary license):
+- Electron & electron-updater (MIT License)
+- React & React DOM (MIT License)
+- Vite & TypeScript (MIT / Apache-2.0 Licenses)
+- Tailwind CSS & Lucide React (MIT / ISC Licenses)
+- Express, ws, cors, node-qrcode, selfsigned (MIT Licenses)
+- Supabase JS Client (@supabase/supabase-js) (MIT License)
+- youtubei.js (MIT License)
+- yt-dlp (Unlicense) — bundled Windows executable under resources/bin/

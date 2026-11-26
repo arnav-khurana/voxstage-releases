@@ -1,0 +1,55 @@
+VoxStage Proprietary Software License — All Rights Reserved
+
+Copyright (c) 2026 Arnav Khurana (VoxStage). All Rights Reserved.
+
+NOTICE: This software, its source code, compiled desktop installers, audio
+processing engines, user interface assets, and documentation (collectively,
+the "Software") are the exclusive proprietary intellectual property of
+Arnav Khurana ("Owner").
+
+1. NO OPEN-SOURCE LICENSE GRANTED
+--------------------------------
+Viewing or accessing this repository on GitHub does NOT grant any open-source
+license (including MIT, Apache, or GPL). All rights not expressly granted in
+this License are reserved by the Owner.
+
+2. PERMITTED USE (OFFICIAL RELEASES)
+------------------------------------
+Subject to compliance with these terms, the Owner grants end users a limited,
+non-exclusive, non-transferable, revocable license to download and run
+official compiled VoxStage desktop releases ("VoxStage Starter") for lawful
+personal karaoke recording and vocal mixing, or via the official web app at
+https://voxstage.vercel.app. Commercial features ("VoxStage Creator Pro") are
+governed by applicable commercial/subscription terms.
+
+3. RESTRICTIONS
+---------------
+Without prior express written permission from Arnav Khurana, you may NOT:
+  (a) Copy, reproduce, publish, or redistribute the Software or source code;
+  (b) Modify, adapt, translate, or create derivative works from the Software;
+  (c) Sell, rent, lease, sublicense, or commercially exploit any portion of
+      the Software or repackage its installers/assets as your own product;
+  (d) Remove, obscure, or alter any copyright, trademark, or legal notice.
+
+4. TRADEMARK RESERVATION
+------------------------
+"VoxStage", the VoxStage logo, icon, and "VoxStage Desktop Studio" are
+trademarks of Arnav Khurana. No license to use any trademark or branding is
+granted hereunder.
+
+5. THIRD-PARTY OPEN-SOURCE COMPONENTS
+-------------------------------------
+Certain bundled libraries and tools (listed in NOTICE) remain licensed to you
+by their respective authors under their own open-source licenses.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+---------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+OWNER OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+Legal & Licensing Inquiries: khuranaarnav20@gmail.com
